@@ -16,10 +16,10 @@ int fs_open_file(char const *filepath)
 
     desc = open(filepath, O_RDONLY);
     if (desc >= 0) {
-        my_putstr("SUCCESS");
+        my_putstr("SUCCESS\n");
     }
     else {
-        my_putstr("FAILURE");
+        my_putstr("FAILURE\n");
     }
     return desc;
 }
