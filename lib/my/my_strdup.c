@@ -12,11 +12,11 @@ int my_strlen(char *str);
 char *my_strdup(char *orig)
 {
     char *cop;
-    int l;
+    int lon;
 
-    l = my_strlen(orig);
-    cop = malloc(sizeof(char) * (l + 1));
-    for (int i = 0; i < l; i++) {
+    lon = my_strlen(orig);
+    cop = malloc(sizeof(char) * (lon + 1));
+    for (int i = 0; i < lon; i++) {
         cop[i] = orig[i];
     }
     return cop;
